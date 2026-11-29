@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or share an idea
+    url: https://github.com/orgs/stoa-labs-oss/discussions
+    about: Use Discussions for questions, ideas, and general conversation.
+  - name: Report a security vulnerability
+    url: https://github.com/stoa-labs-oss/.github/blob/main/SECURITY.md
+    about: Please do not open a public issue for vulnerabilities. Read our security policy for private reporting options.
