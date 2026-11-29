@@ -1,18 +1,6 @@
-<!--
-  Place this file at: <your-org>/.github/profile/README.md
-  Replace "stoa-labs" in the links below if your GitHub organization uses a different handle.
-
-  Optional logo block (uncomment and adjust the paths once your logo files are in the repo):
-
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
-      <img src="./assets/logo-light.svg" alt="Stoa Labs" width="96">
-    </picture>
-  </p>
--->
-
-<h1 align="center">Stoa Labs</h1>
+<p align="center">
+  <img src="./stoa_dark.png" alt="Stoa Labs" width="120">
+</p>
 
 <p align="center">
   <strong>Calm security, built in the open.</strong>
@@ -23,6 +11,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/orgs/stoa-labs-oss/repositories">Repositories</a> &nbsp;·&nbsp;
   <a href="https://github.com/orgs/stoa-labs-oss/discussions">Discussions</a> &nbsp;·&nbsp;
   <a href="#get-involved">Contribute</a> &nbsp;·&nbsp;
   <a href="#security">Security</a>
@@ -38,10 +27,25 @@ The name comes from the *stoa*, the covered colonnade in ancient Athens where pe
 
 We believe strong defenses should not depend on a large budget. Teams that handle sensitive data deserve tools they can self-host, audit, and trust.
 
+## Focus Areas
+
+We are building toward open source alternatives in areas where good security is often locked behind expensive commercial products.
+
+- **AI and LLM security.** Protecting applications that use large language models from prompt injection, jailbreaks, and data leakage.
+- **API security.** Passive discovery of undocumented endpoints and detection of business logic abuse.
+- **Client-side security.** Monitoring third-party scripts in the browser to catch silent data theft.
+- **Bot management.** Open, transparent defenses against automated abuse.
+
+These are areas of interest, not commitments. We prefer to ship one tool well before starting the next, and we will announce projects here as they are ready.
+
+## Projects
+
+Our first projects are in preparation. Watch this organization or check the [repositories](https://github.com/orgs/stoa-labs-oss/repositories) page for updates.
+
 ## Principles
 
 - **Open by default.** Code, roadmap, and discussions happen in public.
-- **Honest claims.** We state limitations clearly and publish evaluation methods so results can be reproduced.
+- **Honest claims.** We state limitations clearly and publish evaluation methods so results can be reproduced. No security tool offers absolute protection, and we will not pretend otherwise.
 - **Secure by example.** As a security organization, our own supply chain and release process should meet the standard we ask of others.
 - **Simple over clever.** Tools that are easy to deploy and understand get used. Tools that are not get skipped.
 - **Welcoming community.** Good ideas can come from anyone, regardless of background or experience level.
@@ -51,7 +55,7 @@ We believe strong defenses should not depend on a large budget. Teams that handl
 There are many ways to contribute, and not all of them involve writing code.
 
 - **Open an issue** to report bugs, request features, or share a use case.
-- **Share detection samples** (with sensitive data removed) to help improve rules and benchmarks.
+- **Share ideas and feedback** about the tools you wish existed.
 - **Improve documentation**, examples, and translations.
 - **Contribute code** by picking up issues labeled `good first issue` or `help wanted`.
 - **Join the conversation** in [GitHub Discussions](https://github.com/orgs/stoa-labs-oss/discussions).
