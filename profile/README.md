@@ -1,6 +1,12 @@
 <p align="center">
-  <img src="./stoa_dark.png" alt="Stoa Labs" width="120">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./stoa_light.png">
+    <source media="(prefers-color-scheme: light)" srcset="./stoa_dark.png">
+    <img src="./stoa_dark.png" alt="Stoa Labs" width="120">
+  </picture>
 </p>
+
+<h1 align="center">Stoa Labs</h1>
 
 <p align="center">
   <strong>Calm security, built in the open.</strong>
